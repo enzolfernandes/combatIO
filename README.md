@@ -4,6 +4,8 @@ I designed and programmed CombatIO, a generic I/O board built on the ESP32 DevKi
 
 The project covers both the hardware (schematic and PCB in EasyEDA) and the firmware (C++ with PlatformIO and the Arduino framework).
 
+![CombatIO block diagram](docs/combatio_block_diagram.png)
+
 ## Features
 
 - **PS4 control over Bluetooth:** joystick mapping with dead zone, controller LED feedback and automatic motor stop when the controller disconnects.
